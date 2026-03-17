@@ -1,0 +1,9 @@
+@media(max-width:400px){
+    .token1_content{
+        align-items: start;
+    }
+
+    .token1_text{
+        text-align: left;
+    }
+}

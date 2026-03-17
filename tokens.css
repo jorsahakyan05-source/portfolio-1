@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1515px;
+    min-width: 358px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+:root {
+    --boldFont: Bold;
+    --regularFont: Regular;
+    --mediumFont: Medium;
+    --blue: #0328EE;
+    --white: #ffff;
+    --bg: #010725;
+    --darkblue: #010D50;
+}
+
+@font-face {
+    font-family: Bold;
+    src: url(fonts/DMSans_24pt-Bold.ttf);
+}
+
+@font-face {
+    font-family: Regular;
+    src: url(fonts/DMSans_18pt-Regular.ttf);
+}
+
+@font-face {
+    font-family: Medium;
+    src: url(fonts/DMSans_18pt-Medium.ttf);
+}
+
+
+.token1 {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.token1_content {
+    max-width: 568px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.token_name {
+    font-family: var(--boldFont);
+    font-size: clamp(38px, 9vw, 66px);
+    color: var(--white);
+}
+
+.token1_text {
+    font-family: var(--regularFont);
+    font-size: clamp(16px, 5vw, 18px);
+    color: var(--white);
+    text-align: center;
+}
+
+.token2 {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 101px;
+}
+
+.token2_content {
+    max-width: 1199px;
+    width: 100%;
+    min-height: 631px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+}
+
+.token_item {
+    width: 100%;
+    min-height: 99px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+.token_item::after {
+    content: "";
+    position: absolute;
+    max-width: 1200px;
+    width: 100%;
+    border: 1px solid #3837377d;
+    transform: translateY(99px);
+}
+
+.item {
+    font-family: var(--boldFont);
+    font-size: 16px;
+    color: var(--white);
+    text-transform: uppercase;
+    border-radius: 0%;
+    background: none;
+}
+
+.item1 {
+    max-width: 300px;
+    width: 100%;
+    height: 99px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.item2 {
+    max-width: 299px;
+    width: 100%;
+    height: 99px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.item3 {
+    max-width: 240px;
+    width: 100%;
+    height: 99px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.item4 {
+    max-width: 240px;
+    width: 100%;
+    height: 99px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.item5 {
+    max-width: 120px;
+    width: 100%;
+    height: 99px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.bitcoin {
+    max-width: 181px;
+    width: 100%;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
+
+    span {
+        width: 46px;
+        height: 46px;
+        background: var(--white);
+        border-radius: 1000px;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 7px 11px;
+    }
+
+    h3 {
+        font-family: var(--boldFont);
+        font-size: 18px;
+        text-transform: none;
+        color: var(--white);
+    }
+
+    button {
+        width: 41px;
+        height: 26px;
+        border-radius: 1000px;
+        background-color: var(--darkblue);
+        font-family: var(--mediumFont);
+        font-size: 12px;
+        text-transform: uppercase;
+        border: none;
+        color: var(--white);
+    }
+}
+
+.item-1 {
+    font-family: var(--regularFont);
+    font-size: 16px;
+    color: var(--white);
+    text-transform: none;
+}
+
+.item-2 {
+    font-family: var(--boldFont);
+    font-size: 16px;
+    color: var(--white);
+    text-transform: none;
+}
+
+.token1_item {
+    width: 100%;
+    min-height: 133px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.token1_item::after {
+    content: "";
+    position: absolute;
+    max-width: 1200px;
+    width: 100%;
+    border: 1px solid #3837377d;
+    transform: translateY(55px);
+}
+
+a {
+    font-family: var(--regularFont);
+    font-size: 16px;
+    color: var(--white);
+}
+
+.token2_opt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 148px;
+    border: 1px solid #fff;
+}
+
+.token2_opt_content {
+    max-width: 358px;
+    width: 100%;
+    min-height: 671px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #fff;
+}
+
+#bitcoin_opt {
+    max-width: 180px;
+    width: 100%;
+    height: 46px;
+    background: var(--bg);
+    color: white;
+}
+
+.opt_content {
+    max-width: 180px;
+    width: 100%;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
+}
+
+.opt_img {
+    z-index: 999px;
+
+}

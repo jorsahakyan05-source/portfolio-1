@@ -1,0 +1,174 @@
+@media(max-width:1512px) {
+    
+    .section2{
+        margin: 127px auto !important;
+    }
+
+    .footer{
+        margin-top: 230px !important;
+    }
+}
+
+@media(max-width:1200px) {
+    .box3_content {
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        gap: 0;
+    }
+
+    .box3_left {
+        flex-direction: row;
+        max-width: 100%;
+        width: 100% !important;
+    }
+
+}
+
+@media(max-width:1050px) {
+    .box2_down_up {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media(max-width:1100px) {
+    .box5_content {
+        align-items: center;
+        gap: 24px;
+    }
+
+    .box5_down {
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:1000px) {
+    .box3_left {
+        flex-direction: column !important;
+        max-width: 607px;
+        width: 100%;
+    }
+
+    .box3_content {
+        gap: 64px !important;
+    }
+
+    .box4_content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box4_left {
+        justify-content: center;
+        width: 100%;
+        gap: 16px;
+    }
+
+    .box4_content {
+        gap: 40px;
+    }
+}
+
+@media(max-width:920px) {
+    .box2_up {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .box2_content {
+        justify-content: center;
+        gap: 65px;
+        /* border: 1px solid #fff; */
+    }
+}
+
+@media(max-width:760px) {
+    .box1_title {
+        text-align: center;
+    }
+
+    .box5_up {
+        display: flex;
+        flex-direction: column;
+        max-width: 330px;
+        align-items: start;
+        gap: 16px;
+        /* border: 1px solid #fff; */
+    }
+
+    .box5_up_text {
+        max-width: 330px;
+    }
+
+    .box5_title {
+        max-width: 330px;
+        /* border: 1px solid #fff; */
+    }
+}
+
+@media(max-width:650px) {
+    .box4_right_item {
+        justify-content: center;
+    }
+
+    .box4_right_item::after {
+        transform: translateX(2.5%);
+        width: 95%;
+    }
+}
+
+@media(max-width:600px) {
+    .box3_left_up {
+        gap: 0;
+    }
+
+    .box3_up_text {
+        gap: 30px;
+        justify-content: start;
+    }
+}
+
+@media(max-width:500px) {
+    .box2_up_item {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 32px;
+    }
+}
+
+@media(max-width:455px) {
+
+    .box1 {
+        margin: 48px auto 0;
+    }
+
+    .box1_title {
+        max-width: 97%;
+    }
+
+    .box1_text {
+        max-width: 85%;
+
+        p {
+
+            text-align: left;
+        }
+    }
+
+    .box5_item_text1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .item_profesia {
+            width: 129px;
+        }
+    }
+
+    .footer{
+        margin-top: 480px !important;
+    }
+
+}

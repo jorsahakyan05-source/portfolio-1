@@ -1,0 +1,38 @@
+@media(max-width:1080px){
+    .div1_down{
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width:1000px){
+    .div1_up{
+        flex-wrap: wrap;
+    }
+}
+@media(max-width:840px){
+    .div1_up_btn{
+        max-width: 276px !important;
+        justify-content: start !important;
+        /* border: 1px solid #fff; */
+    }
+
+    .footer{
+        margin-top: 80px !important;
+    }
+}
+
+@media(max-width:600px){
+    .box1_title{
+        max-width: 85%;
+        h1{
+            text-align-last: left;
+        }
+    }
+    
+    .box1_text{
+        max-width: 85%;
+        p{
+            text-align: left
+        }
+    }
+}

@@ -1,0 +1,576 @@
+@media(max-width:1295px) {
+  .section1 {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  
+
+  .sec1_right {
+    max-width: 971px;
+    width: 100%;
+    max-height: 585px;
+    height: 585px;
+    background: url(foto/Apple\ fullComputers.png) no-repeat center/contain;
+    margin-top: 5%;
+  }
+
+  .section7_content {
+    flex-wrap: wrap;
+    gap: 0;
+    justify-content: space-between;
+    justify-content: center;
+  }
+
+  .sec7_left {
+    gap: 0;
+    justify-content: start;
+  }
+
+  .sec7_left_title {
+    h1 {
+      font-size: clamp(28px, 6vw, 42px);
+    }
+  }
+
+  .sec7_right {
+    width: 100%;
+    height: 220px;
+    /* width: 70%; */
+  }
+}
+
+
+@media(max-width:1200px) {
+  .sec11_up {
+    gap: 170px;
+  }
+}
+
+@media(max-width:1127px) {
+  .section4 {
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+  }
+
+  .section4_right {
+    max-width: 930px;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: start;
+    margin-top: 16px;
+
+    .sec4_left_up {
+      max-width: 450px;
+      width: 100%;
+    }
+  }
+
+  .sec4_btn {
+    margin-top: 40px;
+  }
+}
+
+@media(max-width:1050px) {
+
+  .sec2_down {
+    justify-content: center;
+    /* max-width: 900px; */
+    /* width: 100%; */
+    flex-wrap: wrap !important;
+  }
+
+  .section5 {
+    flex-wrap: wrap;
+    gap: 120px;
+    justify-content: center;
+  }
+
+  .section6 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 80px;
+    /* display: none; */
+  }
+
+  .sec6_right {
+    background: url(foto/Apple\ fullComputers.png) no-repeat center/contain;
+  }
+
+  .section7 {
+    margin-top: 40px;
+    width: 100%;
+  }
+
+  .section7_content {
+    width: 100% !important;
+  }
+
+  .swiper-slide {
+    justify-content: space-evenly;
+  }
+}
+
+@media(max-width:1000px) {
+  .section9 {
+    flex-wrap: wrap;
+  }
+
+  .section10 {
+    margin-top: 80px;
+  }
+
+  .sec10_up {
+    gap: 40px;
+  }
+
+
+
+  .section11_content {
+    gap: 100px;
+  }
+
+  .sec11_up {
+    flex-wrap: wrap;
+    /* gap: 199px; */
+    justify-content: center;
+    align-items: start;
+    position: relative;
+  }
+
+  .sec11_up_txt {
+    position: absolute;
+    top: 80px;
+  }
+
+  .sec11_down {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer {
+    margin-top: 80px;
+    flex-wrap: wrap;
+    height: 970px;
+    padding: 0 !important;
+  }
+
+  .footer_down {
+    min-height: 800px;
+    height: 100% !important;
+    justify-content: start;
+    gap: 32px;
+    /* border: 1px solid #000; */
+  }
+
+  .footer_up {
+    flex-wrap: wrap;
+  }
+
+  .footer_down_up {
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    /* gap: 56px; */
+  }
+/* 
+  .footer_down_down {
+    margin-top: 420px;
+  } */
+
+  .footer_right_up {
+    max-width: 100% !important;
+    width: 80%;
+    max-height: 429px !important;
+    height: 429px;
+    /* border: 1px solid #ffff; */
+  }
+
+  .footer_right_up_content {
+    align-items: center;
+    justify-content: space-evenly;
+    max-height: 341px;
+    height: 100% !important;
+  }
+
+  .footer_right_up_title {
+    display: none;
+  }
+
+  .footer_right_up_text {
+    max-height: 94px !important;
+    height: 100%;
+
+    p {
+      font-size: clamp(18px, 4vw, 25px) !important;
+    }
+  }
+
+  .footer_left_up {
+    max-width: 100% !important;
+    width: 80%;
+    justify-content: center;
+  }
+
+  .footel_left_up_content {
+    max-width: 100% !important;
+    width: 100%;
+
+  }
+
+  .footer_down_down {
+    align-items: center;
+    /* border: 1px solid #000; */
+  }
+
+  .footer_slash {
+    width: 95%;
+  }
+}
+
+@media(max-width:850px) {
+
+  .nav {
+    width: 154px;
+  }
+
+  .Download_up {
+    display: none;
+  }
+
+  .home_link {
+    display: none;
+  }
+
+  .header_logo{
+    justify-content: center;
+    gap: 7px;
+  }
+
+  .home_link__responsive {
+    display: block !important;
+    /* color: white; */
+  }
+
+  .header_container {
+    justify-content: space-evenly;
+  }
+
+  .nav_item {
+    transition: 0.7s;
+    position: fixed;
+    max-width: 350px;
+    border-radius: 10px;
+    width: 100%;
+    height: calc(100vh - 98px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    transform: translateX(-110%);
+    position: absolute;
+    top: 132px;
+    left: 0;
+    background: rgb(14, 108, 147);
+    box-shadow: -5px 0px 50px 0 white;
+  }
+
+  .nav_link {
+    font-size: clamp(22px, 3vw, 25px);
+  }
+
+  .slash {
+    display: none;
+  }
+
+  .icon {
+    display: flex !important;
+  }
+
+  
+
+  .sec10_up {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    /* margin-bottom: 96px; */
+  }
+
+  .sec10_down {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+
+  /* .sec10_btn {
+    position: absolute;
+    bottom: -671px;
+    left: 50%;
+    transform: translateX(-50%);
+  } */
+
+  .section11 {
+    margin-top: 80px;
+  }
+}
+
+@media(max-width:802px) {
+  .section4_right {
+    max-width: 1450px;
+    width: 325px;
+    height: 622px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    .sec4_left_up {
+      max-width: 325px;
+      width: 100%;
+    }
+  }
+
+  .section4_center {
+    margin: 16px auto 0;
+  }
+
+}
+
+@media(max-width:790px) {
+  .section10 {
+    gap: 20px;
+  }
+
+  .sec10_up {
+    /* height: 166px; */
+    flex-direction: column;
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+    /* margin: 0; */
+    column-gap: 16px;
+  }
+
+  .sec10_btn {
+    bottom: -1300px;
+  }
+
+}
+
+@media(max-width:683px) {
+  .section3 {
+    margin: 273px auto 0
+  }
+}
+
+@media(max-width:770px) {
+  .slide_txt {
+    width: 70%;
+  }
+
+  .slide_item {
+    width: 70%;
+  }
+}
+
+@media(max-width:650px) {
+
+  .header {
+    height: 90px;
+  }
+
+  .section1 {
+    margin-top: 0;
+  }
+
+  .sec1_right {
+    max-width: 650px;
+    width: 100%;
+    height: 400px;
+    margin-top: 0;
+    background: url(foto/Apple\ Computers.png) no-repeat /cover;
+  }
+
+  .sec1btns {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sec1_text {
+    p {
+      text-align: center;
+    }
+  }
+
+  .sec1_title {
+    h1 {
+      text-align: center;
+    }
+  }
+
+  .section2 {
+    margin: 80px 0 0 0;
+  }
+
+  .sec3_title {
+    h1 {
+      text-align: center;
+    }
+  }
+
+  .sec3_text {
+    justify-content: center;
+
+    p {
+      text-align: center;
+    }
+  }
+
+  .section6 {
+    gap: 0;
+  }
+
+  .sec7_left_text {
+    gap: 0;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+  }
+
+  .sec7_left {
+    align-items: center;
+  }
+
+  .sec7_left_btn {
+    width: 100%;
+  }
+
+}
+
+@media(max-width:550px) {
+
+  .sec9_left {
+    justify-content: space-evenly;
+  }
+
+  .footer_right_up_btn_block {
+    /* border: 1px solid #fff; */
+    max-height: 156px;
+    height: 100% !important;
+    flex-wrap: wrap;
+    /* gap: 43px; */
+    justify-content: center;
+  }
+
+  .footer_right_up_text {
+    width: 80%;
+  }
+
+  .footer_right_up {
+    justify-content: center !important;
+    height: 359px !important;
+  }
+
+  .footer_btn {
+    max-width: 274px;
+    width: 100% !important;
+  }
+}
+
+@media(max-width:433px) {
+  .section3 {
+    margin: 446px auto 0;
+    height: 150px;
+    gap: 0;
+    /* align-items: center; */
+
+  }
+
+  .sec3_title {
+    /* width: 350px; */
+
+    h1 {
+      text-align: center;
+    }
+  }
+
+  .sec3_text {
+    p {
+      text-align: center;
+    }
+  }
+
+  .sec5_left {
+    height: 382.53px;
+  }
+
+  .swiper-slide {
+    align-items: center !important;
+  }
+
+
+  .sec9_title {
+    height: 36px;
+  }
+
+  .section9 {
+    margin-top: 120px;
+  }
+
+  .sec9_left_txt {
+    gap: 16px;
+    justify-content: space-evenly;
+  }
+
+  .sec10_up {
+    height: 166px;
+    gap: 46px;
+    margin: 0;
+    /* border: 1px solid #000; */
+  }
+
+  .sec10_title {
+    height: 72px;
+  }
+
+  .sec10_up_txt {
+    height: 78px;
+  }
+
+
+  .sec11_down_left_item {
+    position: relative;
+    gap: 5px;
+  }
+/* 
+  .sec11_down_btn2 {
+    position: absolute;
+    top: 200px;
+  } */
+
+  
+}
+
+@media(max-width:376px) {
+  .sec4_center_txt {
+    align-items: center;
+  }
+
+  .sec7_left {
+    gap: 16px;
+  }
+
+  .section7_content {
+    gap: 0;
+    justify-content: start;
+  }
+
+  .sec7_right {
+    justify-self: start;
+  }
+
+  .swiper-slide {
+    align-items: start;
+    max-width: 375px;
+  }
+}
